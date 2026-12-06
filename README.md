@@ -1,13 +1,18 @@
 # VR Racing Simulation
 
-A VR racing game made in Unity for my DMT314 final project. You drive a car around a race track and a snowy track, with a Meta Quest headset and a Logitech G29 steering wheel or VR controllers.
+A VR racing game made in Unity by a team of three for our DMT314 final project. You drive a car around a race track and a snowy track, with a Meta Quest headset and a Logitech G29 steering wheel or VR controllers.
 
-## What I built
+## My part
+
+I was responsible for the mechanics and the controls:
 
 - **Car driving** (`Assets/Car Scripts/`): car controller, VR car controller, wheel vehicle with Unity's new Input System, anti-roll bar, camera switching.
-- **Laps** (`LapManager.cs`, lap prefabs): lap counting and the lap UI.
 - **Controls** (`DrivingControls.inputactions`, `XRCarControls.inputactions`, `VRControls.inputactions`): steering wheel, pedals and VR controller input.
-- **Two tracks** (`Assets/Race Track Scenes/`, `Assets/Snowy Track Scenes/`): the scenes in the build, with props, terrain and engine sounds.
+
+## Also in this repo
+
+- **Two tracks** (`Assets/Race Track Scenes/`, `Assets/Snowy Track Scenes/`): the levels in the build.
+- **Laps** (`LapManager.cs`, lap prefabs), props, terrain and engine sounds.
 
 ## Built with
 
