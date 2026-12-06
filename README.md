@@ -1,13 +1,18 @@
 # VR Racing Simulation
 
-A VR racing game made in Unity by a team of three for our DMT314 final project. You drive a car around a race track and a snowy track, with a Meta Quest headset and a Logitech G29 steering wheel or VR controllers.
+A VR racing game made in Unity by a team of three for our DMT314 final project. You drive a car around a race track and a snowy track, in VR with a Meta Quest headset, and control it with the keyboard, the Quest controllers or a Logitech G29 steering wheel.
 
 ## My part
 
-I was responsible for the mechanics and the controls:
+I was responsible for the mechanics and the controls. The car can be driven with three different controls:
 
-- **Car driving** (`Assets/Car Scripts/`): car controller, VR car controller, wheel vehicle with Unity's new Input System, anti-roll bar, camera switching.
-- **Controls** (`DrivingControls.inputactions`, `XRCarControls.inputactions`, `VRControls.inputactions`): steering wheel, pedals and VR controller input.
+| Control | Scripts and input setup |
+|---|---|
+| **Keyboard** | `InputManager.cs`: arrow keys / WASD to drive and steer, Space to brake, Left Shift to boost; `CameraManager.cs` switches the camera |
+| **Meta Quest controllers** | `VRCarController.cs`, `XRCarControls.inputactions`, `VRControls.inputactions`: thumbsticks, trigger, grip and buttons on the Touch controllers |
+| **Logitech G29 steering wheel and pedals** | `DrivingControls.cs`, `DrivingControls.inputactions`, `VRWheelVehicle_NewInput.cs`: steering, throttle and brake, plus menu navigation |
+
+All three drive the same car mechanics: `CarController.cs` (vehicle physics and driving) and `AntiRollBar.cs` (keeps the car stable in corners).
 
 ## Also in this repo
 
