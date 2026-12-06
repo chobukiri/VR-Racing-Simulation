@@ -1,0 +1,54 @@
+{
+    "name": "VRControls",
+    "maps": [
+        {
+            "name": "XRI RightHand",
+            "id": "d778805b-b43b-4bd9-a6e3-f2ad0886dbff",
+            "actions": [
+                {
+                    "name": "Thumbstick Vertical",
+                    "type": "Value",
+                    "id": "491328c7-9176-47a5-9217-c1ac41c100cd",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "PrimaryButton",
+                    "type": "Button",
+                    "id": "60d5a94f-76bd-4e91-8e13-13029cf25e71",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c0c0e133-9bc4-44cb-92cd-ff7d19498f05",
+                    "path": "<OculusTouchController>{RightHand}/thumbstick/y",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Thumbstick Vertical",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "e521555a-8607-4269-9b3f-839ef0cf816e",
+                    "path": "<OculusTouchController>{RightHand}/primaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "PrimaryButton",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

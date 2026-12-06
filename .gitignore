@@ -1,0 +1,46 @@
+# Upload only the owner's own work. Everything else (Unity's cache, builds,
+# old exports, Asset Store packs) stays on the drive. See README.md for the packs.
+
+/*
+!/.gitignore
+!/README.md
+!/Packages/
+!/ProjectSettings/
+!/Assets/
+
+# Assets: ignore everything, then allow the owner's own folders and files
+/Assets/*
+!/Assets/Car Scripts/
+!/Assets/Car Scripts.meta
+!/Assets/Car Sound/
+!/Assets/Car Sound.meta
+!/Assets/Going to use Props/
+!/Assets/Going to use Props.meta
+!/Assets/Race Track Scenes/
+!/Assets/Race Track Scenes.meta
+!/Assets/Snowy Track Scenes/
+!/Assets/Snowy Track Scenes.meta
+!/Assets/XR/
+!/Assets/XR.meta
+!/Assets/XRI/
+!/Assets/XRI.meta
+!/Assets/_TerrainAutoUpgrade/
+!/Assets/_TerrainAutoUpgrade.meta
+!/Assets/DrivingControls.cs
+!/Assets/DrivingControls.cs.meta
+!/Assets/DrivingControls.inputactions
+!/Assets/DrivingControls.inputactions.meta
+!/Assets/VRControls.inputactions
+!/Assets/VRControls.inputactions.meta
+!/Assets/XRCarControls.inputactions
+!/Assets/XRCarControls.inputactions.meta
+!/Assets/New Terrain.asset
+!/Assets/New Terrain.asset.meta
+!/Assets/New Terrain 1.asset
+!/Assets/New Terrain 1.asset.meta
+!/Assets/UniversalRenderPipelineAsset.asset
+!/Assets/UniversalRenderPipelineAsset.asset.meta
+!/Assets/UniversalRenderPipelineAsset_Renderer.asset
+!/Assets/UniversalRenderPipelineAsset_Renderer.asset.meta
+!/Assets/UniversalRenderPipelineGlobalSettings.asset
+!/Assets/UniversalRenderPipelineGlobalSettings.asset.meta

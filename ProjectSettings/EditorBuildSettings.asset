@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Race Track Scenes/Race Track.unity
+    guid: 4f39938a88d099140be2be025e724f02
+  - enabled: 1
+    path: Assets/Snowy Track Scenes/SampleScene.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: dfaacbc352c00244d8fd56fd309346d9, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: c706456f931fe9a4c8d375e8c4513b32, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 5f2805db49cc77945b62cc7986511717, type: 2}
