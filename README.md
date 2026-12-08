@@ -1,6 +1,6 @@
 # VR Racing Simulation
 
-A VR racing game made in Unity by a team of three for our DMT314 final project. You drive a car around a race track and a snowy track, in VR with a Meta Quest headset, and control it with the keyboard, the Quest controllers or a Logitech G29 steering wheel.
+A VR racing game made in Unity by a team of three for our VR final project. You drive a car around a city track and a snowy track, in VR with a Meta Quest headset, and control it with the keyboard, the Quest controllers or a Logitech G29 steering wheel.
 
 ## My part
 
@@ -43,4 +43,3 @@ This repo has only my own work. The models, textures and environments came from 
 - PolygonPi Fence Layout
 - XR Interaction Toolkit Starter Assets (sample, from the Package Manager)
 
-Without them, the scripts and scenes still open, but some objects show up pink or missing.
